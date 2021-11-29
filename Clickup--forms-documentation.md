@@ -6,7 +6,7 @@ Clickup is being developed lightning fast and new features are added constantly,
 
 # How Clickup works
 
-Clickup is organized in levels. The highest level is your workspace. This is the unit you pay your monthly subscription for. Below your workspace you have the following levels:
+Clickup is organized in levels. The highest level is your workspace. This is the unit that you pay your monthly subscription for. Below your workspace you have the following levels:
 * Spaces
 * Folders
 * Lists
