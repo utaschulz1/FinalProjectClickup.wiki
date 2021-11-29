@@ -1,4 +1,4 @@
-# What is [see features on clickup.com](https://clickup.com/features?utm_source=google&utm_medium=cpc&utm_term=click%20up&targetid=kwd-299552636799&utm_campaign=branded-search-tIS-generic&utm_content=&gclid=Cj0KCQiAkZKNBhDiARIsAPsk0Wh0JpqvtC0URGBLrWnH1NwY2XzXTWWO_Oz2cYN4e2X4S0ChiMaJq1MaAub-EALw_wcB)
+# What is [Clickup](https://clickup.com/features?utm_source=google&utm_medium=cpc&utm_term=click%20up&targetid=kwd-299552636799&utm_campaign=branded-search-tIS-generic&utm_content=&gclid=Cj0KCQiAkZKNBhDiARIsAPsk0Wh0JpqvtC0URGBLrWnH1NwY2XzXTWWO_Oz2cYN4e2X4S0ChiMaJq1MaAub-EALw_wcB)
 
 Clickup is a collaborative productivity tool that claims to combine many applications in just one tool. It started as a project management tool, but now it is rather a business management tool with many integrations, like email, github or slack. You can automize any workflow you want. You can add custom fields, create views, tables, calculate with fields in tables and create dashboards. Also ocuments are supported.
 
