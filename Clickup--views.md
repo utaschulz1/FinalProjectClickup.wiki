@@ -1,4 +1,4 @@
-# Forms
+# Form view
 ## About form view
 The form builder comes as a view. You can create a form view in a space. The form data will be submitted to a task in a list. So you have to specify a target list. For the feedback form this would be the list of your client or project or a nested list within.
 You can duplicate the form in the same space and point it to another list. 
