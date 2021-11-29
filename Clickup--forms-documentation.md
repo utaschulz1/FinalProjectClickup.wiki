@@ -4,7 +4,7 @@ Clickup is a collaborative productivity tool that claims to combine many applica
 
 Clickup is being developed lightning fast and new features are added constantly.
 
-# How does Clickup work
+# How Clickup works
 
 Clickup is organized in levels. The highest level is your workspace. This is the unit you pay your monthly subscription for. Below your workspace you have the following levels:
 * Spaces
@@ -14,17 +14,27 @@ Clickup is organized in levels. The highest level is your workspace. This is the
 * Subtaks
 * Sublevels of subtaks
 
-Lists are obligatory, A task needs to be in a list. Tasks can be visible in various lists. A Task has a status.
+Lists are obligatory, A task needs to be in a list. Tasks can be visible in various lists. A Task has a status that can change.
+Views serve to sort, filter and calculate the information stored on the different levels
 
+# Tasks
 ## About tasks
 A task is where your dataset lives. This can be a real task with due date and assignee, or it can be a vendor dataset in your vendor database, that you organized in list. It can be a lead contact in your customer management database. A task is a set of data that you can shape and that you can carry through a process or a workflow by changing the status - automatically triggered or manually.
 
-## About statuses
+## How to create a task
 
+# Statuses
+## About status
+## How to create statuses
+
+# Views
 ## About views
+## How to create a view
 
-# 
+# Templates
+## About templates
+## How to create a template
 
-# How does the Form View work
-
-##
+# Forms
+## About form view
+## How to create a form
