@@ -23,9 +23,17 @@ But you can move lists. So, if you create your form on a list level, you will be
 In this tutorial you will learn how to create [this feedback request form](https://forms.clickup.com/f/q6q90-421/39GX9VJVNK2FT4X2VL?Email=xxxxx).
 
 This is a feedback request form that you can duplicate and adjust for each project that you completed to ask your client for feedback and to contribute to your testimonial feature on your website. 
-### Why keeping a feedback form in Clickup and not on my website
+### Why keeping a feedback form in Clickup and not on your website
 It is practical to collect project feedback in Clickup, because this is where the project lives. Here it is easy to check the testimonial and suggestions of the client, get back to the client for clarifications and approvement and implement lessons learned in existing workflows or templates for the next time.
 Using the status field and the Clickup API you can get testimonial data to your website.
 
 ### STEP 1
 For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: You would not be able to choose which list the form will be created in, and you could move the list including the form to elsewhere in your workspace. 
+
+On space level, go to your view bar and click on `+View`
+
+### STEP 2
+
+In the dropdown menu, click on `Form`, enter a name into the active field, and click on `Add view`.
+
+### STEP 3
