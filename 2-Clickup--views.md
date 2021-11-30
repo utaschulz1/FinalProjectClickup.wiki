@@ -10,9 +10,8 @@ It pulls its data fields, also custom fields, from the space or the list that it
 Every submit creates a task with the submitted data. The form data will be submitted as a task to the list the form belongs to. If the form was created on a space level, it will be submitted to any list in that space. In this case you have to point it to a target list. 
 You can also point different forms to the same list, for example a list for all feedbacks submitted by forms for various projects. 
 ### Where can you create a form view
-*in a space 
-
-*in a list
+* in a space 
+* in a list
 ### Where can you use the form
 You can point the submitted form data to any list within the space or list that the form belongs to.
 The form itself is a Clickup view. You will not be able to move it. You can duplicate and adjust it as you want.
