@@ -14,7 +14,8 @@ You can also point different forms to the same list, for example a list for all 
 * in a space 
 * in a list
 ### Where can you use the form
-You can point the submitted form data to any list within the space or list that the form belongs to.
+You can point the submitted form data to any list within the space that the form belongs to. If you create it on list level the submitted data set will be saved as task to that list.
+
 The form itself is a Clickup view. You will not be able to move it. You can duplicate and adjust it as you want.
 But you can move lists. So, if you create your form on a list level, you will be able to duplicate that list and move it to where you need it. 
 
