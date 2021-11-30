@@ -46,7 +46,7 @@ In the configuration menu do this:
 * point to the list the data sets will be saved to
 * optional: add one or more assignees
 * optional: select a [task template](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#templates)
-* optional: add redirect URL - Instead of the confirmation message you can point to a webpage. Note: If you use `embed code` for the form, it seems to be impossible to use the redirect URL.
+* optional: add redirect URL - Instead of the confirmation message you can point to a webpage. Note: If you use `embed code` for the form, it is impossible to use the redirect URL for security reasons.
 * select theme and button color
 * decide if you want the Clickup label at the bottom of the form
 * decide if you want recaptcha on your form
