@@ -5,7 +5,7 @@ The form builder comes as a Clickup view, called form view. Therefore, the form 
 
 **It is displayed as the form view in the view bar.** 
 
-It pulls fields, also custom fields from the space or list that it belongs to. If you create custom fields in your form, they will be save in the space or list, that the form belongs to. 
+It pulls its data fields, also custom fields, from the space or the list that it belongs to. If you create custom fields in your form, they will be save in the space or list, that the form belongs to. 
 Every submit creates a task with the submitted data. The form data will be submitted as a task to the list the form belongs to. If the form was created on a space level, it will be submitted to any list in that space. In this case you have to point it to a target list. 
 You can also point different forms to the same list, for example a list for all feedbacks submitted by forms for various projects. 
 ### Where can you create a form view
