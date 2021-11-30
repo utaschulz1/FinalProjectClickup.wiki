@@ -3,7 +3,7 @@
 ### What is a form in Clickup
 The form builder comes as a Clickup view, called form view. Therefore, the form you created is dependent on a space or a list. 
 
-**It is displayed as the form view in the view bar.** 
+_It is displayed as the form view in the view bar._
 
 It pulls its data fields, also custom fields, from the space or the list that it belongs to. If you create custom fields in your form, they will be save in the space or list, that the form belongs to. 
 
@@ -22,5 +22,7 @@ But you can move lists. So, if you create your form on a list level, you will be
 ## How to create a form
 In this tutorial you will learn how to create [this feedback request form](https://forms.clickup.com/f/q6q90-421/39GX9VJVNK2FT4X2VL?Email=xxxxx).
 
-This is a feedrequest form that you can duplicate for each project you completed to ask your client to give feedback and to contribute to your testimonial feature on your website. It is practical to collect project feedback in Clickup, because this is where the project lives. Here it is easy to check the testimonial and suggestions of the client, get back to the client for clarifications and approvement and implement lessons learned in existing workflows or templates for the next time.
-With the help of status and the Clickup API you can get testimonial data to your website.
+This is a feedback request form that you can duplicate and adjust for each project you completed to ask your client for feedback and to contribute to your testimonial feature on your website. 
+### Why keeping a feedback form in Clickup and not on my website
+It is practical to collect project feedback in Clickup, because this is where the project lives. Here it is easy to check the testimonial and suggestions of the client, get back to the client for clarifications and approvement and implement lessons learned in existing workflows or templates for the next time.
+Using the status field and the Clickup API you can get testimonial data to your website.
