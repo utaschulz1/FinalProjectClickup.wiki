@@ -32,8 +32,12 @@ For this tutorial, we will create a form on space level. On list level, the step
 
 On space level, go to your view bar and click on `+View`
 
+> The dropdown menu with all options to create views is displayed.
+
 ### STEP 2
 
 In the dropdown menu, click on `Form`, enter a name into the active field, and click on `Add view`.
+
+> Your new empty form with 2 standard fields is displayed and the settings menu is opend.
 
 ### STEP 3
