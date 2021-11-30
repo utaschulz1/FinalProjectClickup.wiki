@@ -1,8 +1,16 @@
 # Form view
 ## About form view
-The form builder comes as a view. You can create a form view in a space. The form data will be submitted to a task in a list. So you have to specify a target list. For the feedback form this would be the list of your client or project or a nested list within.
-You can duplicate the form in the same space and point it to another list. 
-You can also point different forms to the same list, for example a list for testimonials. Every submit creates a task with the submitted data.
+### What is a form in Clickup
+The form builder comes as a Clickup view, called form view. Therefore, the form, called form view, that you created is dependent on a space or a list. It pulls fields, also custom fields from the space or list that it belongs to. If you create custom fields in your form, they will be save in the space or list, that the form belongs to. 
+Every submit creates a task with the submitted data. The form data will be submitted as a task to the list the form belongs to. If the form was created on a space level, it will be submitted to any list in that space. In this case you have to point it to a target list. 
+You can also point different forms to the same list, for example a list for all feedbacks submitted by forms for various projects. 
+### Where can you create a form view
+*in a space 
+*in a list
+### Where can you use the form
+You can point the submitted form data to any list within the space or list that the form belongs to.
+The form itself is a Clickup view. You will not be able to move it. You can duplicate and adjust it as you want.
+But you can move lists. So, if you create your form on a list level, you will be able to duplicate that list and move it to where you need it. 
 
 ## How to create a form
 In this tutorial you will learn how to create [this feedback request form](https://forms.clickup.com/f/q6q90-421/39GX9VJVNK2FT4X2VL?Email=xxxxx).
