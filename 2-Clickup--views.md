@@ -27,17 +27,35 @@ This is a feedback request form that you can duplicate and adjust for each proje
 It is practical to collect project feedback in Clickup, because this is where the project lives. Here it is easy to check the testimonial and suggestions of the client, get back to the client for clarifications and approvement and implement lessons learned in existing workflows or templates for the next time.
 Using the status field and the Clickup API you can get testimonial data to your website.
 
-### STEP 1
+### STEP 1 Opening new view options
 For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: You would not be able to choose which list the form will be created in, and you could move the list including the form to elsewhere in your workspace. 
 
 On space level, go to your view bar and click on `+View`
 
 > The dropdown menu with all options to create views is displayed.
 
-### STEP 2
+### STEP 2 Creating the new form
 
 In the dropdown menu, click on `Form`, enter a name into the active field, and click on `Add view`.
 
-> Your new empty form with 2 standard fields is displayed and the settings menu is opend.
+> Your new empty form with Clickup avatar and your title is displayed and the settings menu is opend.
 
-### STEP 3
+### STEP 3 Configuring form options
+
+In the configuration menu do this:
+* point to the list the data sets will be saved to
+* optional: add one or more assignees
+* optional: select a [task template](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#templates)
+* optional: add redirect URL - Instead of the confirmation message you can point to a webpage. Note: If you use `embed code` for the form, it seems to be impossible to use the redirect URL.
+* select theme and button color
+* decide if you want the Clickup label at the bottom of the form
+* decide if you want recaptcha on your form
+* click on the Clickup avatar to upload an image
+
+### STEP 4 Add data fields
+
+### STEP 5 Fill out labels and response fields
+
+### STEP 6 View and share
+
+
