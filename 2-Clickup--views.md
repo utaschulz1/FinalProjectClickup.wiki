@@ -57,12 +57,21 @@ Optionally, you can do this:
 * select theme and button color
 * decide if you want the Clickup label at the bottom of the form
 * decide if you want recaptcha on your form
-* click on the Clickup avatar to upload an image
+* click on the Clickup avatar on the form to upload an image
+* click on the description field on the form to enter a description for the reader
 
-### STEP 4 Add data fields
+>Click on the view mode to see the result
+
+For cleaner working space close the configuration options by clicking on the gear icon. Also collaps the navigation panel.
+
+### STEP 4 Adding data fields
 Drag and drop the data fields onto the form. Drag and drop them up and down to bring the fields into the desired order.
 
-### STEP 5 Fill out labels and response fields
+The field _Task name_ and _task description_ will be the title and the description of the task, that will be created on submitting the form. They will be most visible for later on. If no task name is submitted, it will default to _Form Submission + Time stamp_
+
+In the example the task title is pre-filled with the project number and is a hidden field. The description will be used forare used for the testimonial request. 
+
+### STEP 5 Filling out labels and response fields
 
 ### STEP 6 View and share
 
@@ -74,6 +83,11 @@ Drag and drop the data fields onto the form. Drag and drop them up and down to b
 In the example we collected a dataset from one client. The result was a task in a list. You can:
 * download the dataset as CSV
 * automatically trigger actions depending on values of a data field
+* use an API to get the data from [supported fields types](https://github.com/utaschulz1/FinalProjectClickup/wiki/Clickup-API---Get-form-data#api-supported-field-types-of-custom-fields) of your custom fields to wherever you need them
 
 ### What can you do with many datasets from many tasks
+Let's say you have collected many feedback tasks with testimonials from projects. Now you would like to sort project depending on their rating. Or you collected many datasets from a vendor application form, for example translators who submitted their rates and language combination. Now you want to filter for a certain Language combination and sort by price per word. Or you use a form to calculate your project cost and now you would like to create a culmulative invoice for all projects of this month for one client.
+To do this you can:
+* create several views to display the datasets filtered and sorted by field values, priorities or status
+* calculate field values in a table view
 
