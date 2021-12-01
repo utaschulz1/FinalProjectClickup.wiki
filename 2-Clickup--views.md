@@ -60,6 +60,7 @@ Optionally, you can do this:
 * click on the Clickup avatar to upload an image
 
 ### STEP 4 Add data fields
+Drag and drop the data fields onto the form. Drag and drop them up and down to bring the fields into the desired order.
 
 ### STEP 5 Fill out labels and response fields
 
