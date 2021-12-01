@@ -33,13 +33,15 @@ You need to have created a space, and a list in that space. In this example the 
 ### STEP 1 Opening new view options
 For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: You would not be able to choose which list the form will be created in, and you could move the list including the form to elsewhere in your workspace. 
 
-![Opening New View options to create a Clickup View](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step1%20Opening%20Form%20View.png)
+![Opening New View options to create a Clickup View](https://github.com/utaschulz1/FinalProjectClickup/blob/main/STEP1%20Opening%20New%20View%20Options.jpg)
 
 On space level, go to your view bar and click on `+View`
 
 > The dropdown menu with all options to create views is displayed.
 
 ### STEP 2 Creating the new form
+
+![Creating a new form in Clickup views](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step2%20Creating%20Form%20View.jpg)
 
 In the dropdown menu, click on `Form`, enter a name into the active field, and click on `Add view`.
 
@@ -51,6 +53,8 @@ In the configuration menu do this:
 * point to the list the data sets will be saved to
 
 >Remember: Datasets will be saved as tasks. Tasks need to live in a list.
+
+![Configuring form options](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step3%20Configuring%20Form%20Options.jpg)
 
 Optionally, you can do this:
 * add one or more assignees
@@ -66,12 +70,16 @@ Optionally, you can do this:
 
 For cleaner working space close the configuration options by clicking on the gear icon. Also collaps the navigation panel.
 
+![Adding form description and clean working space](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step3_1%20Adding%20Form%20description_Cleaning%20display.jpg)
+
 ### STEP 4 Adding data fields
 Drag and drop the data fields onto the form. Drag and drop them up and down to bring the fields into the desired order.
 
 The field _Task name_ and _task description_ will be the title and the description of the task, that will be created on submitting the form. They will be most visible for later on. If no task name is submitted, it will default to _Form Submission + Time stamp_
 
 You can [add custom fields](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#about-custom-fields) as in the example. If you plan to pass your collected data via the API, look at the [supported field types](https://github.com/utaschulz1/FinalProjectClickup/wiki/Clickup-API---Get-form-data#api-supported-field-types-of-custom-fields) for the API when creating custom fields. For example, a rating field with stars might be beautiful, but it is not supported in the API.
+
+![Adding data fields to the form](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step4%20Adding%20form%20fields.jpg)
 
 ### STEP 5 Pre-filling, hiding and un-requiring fields
 
@@ -82,6 +90,8 @@ Pre-fill all fields that you need and already know, like customer name or email.
 Then, note the content you pre-filled for yourself to get back to it later.
 
 IMPORTANT: Pre-filled content gets only effective, if you also change it in the link of the form you create. Otheriwse you will see _XXXX_ in the created task. You cannot test this feature via the `Viewing` mode. Therefore, you have to go back to this step in [STEP 7](https://github.com/utaschulz1/FinalProjectClickup/wiki/2-Clickup--views#step-8-testing-the-form).
+
+![Personalizing form fields](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step5%20Personalize%20fields.jpg)
 
 ### STEP 6 Personalizing the fields
 
@@ -116,7 +126,9 @@ Click `Submit`.
 ### Step 8 Verifying the dataset
 To verify the submitted data, open the `list` in the `space` where your form view lives and check if the example task with the pre-filled task name _`PO1234_ was created.
 
-### STEP 6 View and share
+![Verifiying the dataset](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step8%20Verifying%20the%20dataset.jpg)
+
+### STEP 9 View and share
 
 ## About processing form data
 * processing data  from one dataset, that is, from one task
