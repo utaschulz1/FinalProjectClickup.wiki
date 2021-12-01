@@ -71,11 +71,17 @@ The field _Task name_ and _task description_ will be the title and the descripti
 
 You can [add custom fields](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#about-custom-fields) as in the example.
 
-### STEP 5 Personalizing the fields
+### STEP 5 Pre-filling, hiding and un-requiring fields
 
 * To make it as easy for the reader as possible to fill in the form, hide pre-filled fields and un-require as many fields as possible. To do this:
 
-Pre-fill all fields that you need and already know, like customer name or email. Click on the `...` menu of the field and enable `Hide`. Uncheck all `Required` checkboxes of fields, that are not strictly necessary. NOTE: You can only submit pre-filled content using the form link, not via the `Viewing` mode.
+Pre-fill all fields that you need and already know, like customer name or email. Click on the `...` menu of the field and enable `Hide`. Uncheck all `Required` checkboxes of fields, that are not strictly necessary.
+
+Then, note the content you pre-filled for yourself to get back to it later.
+
+IMPORTANT: Pre-filled content gets only effective, if you also change it in the link of the form you create. Otheriwse you will see _XXXX_ in the created task. You cannot test this featuren via the `Viewing` mode. Therefore, you have to go back to this step in [STEP 8]().
+
+###STEP 6 Personalizing the fields
 
 * To get a fast overview over the submitted data, you can add field content additionally to the task description. To do this:
 Click on the `...` menu of the field and enable `Also add to task description`
@@ -86,8 +92,11 @@ Click on the `...` menu of the field and enable `Also add to task description`
 
 >Go to `Viewing` mode and check the result.
 
-### STEP 6 Testing the form
-To test the form, click on `Copy link`. Open the link in the Browser, fill in the form and click `Submit`.
+### STEP 8 Testing the form
+To test the form, click on `Copy link`. Open the link in the Browser.
+
+Now you can modify the link in the browser to enter the pre-filled content from [STEP 5]()
+, fill in the form and click `Submit`.
 
 >You should see the confirmation message.
 
