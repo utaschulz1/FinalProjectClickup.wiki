@@ -36,6 +36,7 @@ For this tutorial, we will create a form on space level. On list level, the step
 On space level, go to your view bar and click on `+View`
 
 > The dropdown menu with all options to create views is displayed.
+![Opening New View options to create a Clickup View](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step1%20Opening%20Form%20View.png)
 
 ### STEP 2 Creating the new form
 
