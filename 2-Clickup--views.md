@@ -69,7 +69,7 @@ Drag and drop the data fields onto the form. Drag and drop them up and down to b
 
 The field _Task name_ and _task description_ will be the title and the description of the task, that will be created on submitting the form. They will be most visible for later on. If no task name is submitted, it will default to _Form Submission + Time stamp_
 
-In the example the task title is pre-filled with the project number and is a hidden field. The description will be used forare used for the testimonial request. 
+You can [add custom](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#about-custom-fields) fields as in the example.
 
 ### STEP 5 Filling out labels and response fields
 
