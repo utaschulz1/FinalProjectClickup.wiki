@@ -33,10 +33,11 @@ You need to have created a space, and a list in that space. In this example the 
 ### STEP 1 Opening new view options
 For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: You would not be able to choose which list the form will be created in, and you could move the list including the form to elsewhere in your workspace. 
 
+![Opening New View options to create a Clickup View](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step1%20Opening%20Form%20View.png)
+
 On space level, go to your view bar and click on `+View`
 
 > The dropdown menu with all options to create views is displayed.
-![Opening New View options to create a Clickup View](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step1%20Opening%20Form%20View.png)
 
 ### STEP 2 Creating the new form
 
