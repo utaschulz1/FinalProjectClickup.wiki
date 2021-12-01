@@ -36,4 +36,8 @@ A task is where your dataset lives. This can be a real task with due date and as
 ## About custom fields
 ## How to create a template
 
+# Automations
+## About automatons
+### How to trigger actions
+
 
