@@ -66,5 +66,14 @@ Drag and drop the data fields onto the form. Drag and drop them up and down to b
 
 ### STEP 6 View and share
 
-## How to process form data
+## About processing form data
+* processing data  from one dataset, that is, from one task
+* processing data from many datasets, that is, from many tasks
+
+### What can you do with one dataset in a task
+In the example we collected a dataset from one client. The result was a task in a list. You can:
+* download the dataset as CSV
+* automatically trigger actions depending on values of a data field
+
+### What can you do with many datasets from many tasks
 
