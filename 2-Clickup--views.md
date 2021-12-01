@@ -17,7 +17,7 @@ You can also point different forms to the same list, for example a list for all 
 You can point the submitted form data to any list within the space that the form belongs to. If you create it on list level the submitted data set will be saved as task to that list.
 
 The form itself is a Clickup view. You will not be able to move it. You can duplicate and adjust it as you want.
-But you can move lists. So, if you create your form on a list level, you will be able to duplicate that list and move it to where you need it. 
+However, you can move lists. So, if you create your form on a list level, you will be able to duplicate that list and move it to where you need it. 
 
 ## How to create a form
 In this tutorial you will learn how to create [this feedback request form](https://forms.clickup.com/f/q6q90-421/39GX9VJVNK2FT4X2VL?Email=xxxxx).
@@ -26,6 +26,9 @@ This is a feedback request form that you can duplicate and adjust for each proje
 ### Why keeping a feedback form in Clickup and not on your website
 It is practical to collect project feedback in Clickup, because this is where the project lives. Here it is easy to check the testimonial and suggestions of the client, get back to the client for clarifications and approvement and implement lessons learned in existing workflows or templates for the next time.
 Using the status field and the Clickup API you can get testimonial data to your website.
+
+### Prerequisites
+You need to have created a space, and a list in that space. In this example the space we use is called _Translations_. The list we use is called _Testimonials_.
 
 ### STEP 1 Opening new view options
 For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: You would not be able to choose which list the form will be created in, and you could move the list including the form to elsewhere in your workspace. 
