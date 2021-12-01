@@ -45,6 +45,8 @@ In the dropdown menu, click on `Form`, enter a name into the active field, and c
 In the configuration menu do this:
 * point to the list the data sets will be saved to
 
+>Remember: Datasets will be saved as tasks. Tasks need to live in a list.
+
 Optionally, you can do this:
 * add one or more assignees
 * select a [task template](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#templates) - With or without target task template all your form fields will be created in the target task. But you can create additional fields in the template that are supposed to be filled in later or [trigger an action](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#how-to-trigger-actions): `IF` form field A changes to value X `THEN` change custom field B / priority / status /... to value Y.
