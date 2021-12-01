@@ -69,41 +69,50 @@ Drag and drop the data fields onto the form. Drag and drop them up and down to b
 
 The field _Task name_ and _task description_ will be the title and the description of the task, that will be created on submitting the form. They will be most visible for later on. If no task name is submitted, it will default to _Form Submission + Time stamp_
 
-You can [add custom fields](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#about-custom-fields) as in the example.
+You can [add custom fields](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#about-custom-fields) as in the example. If you plan to pass your collected data via the API, look at the [supported field types](https://github.com/utaschulz1/FinalProjectClickup/wiki/Clickup-API---Get-form-data#api-supported-field-types-of-custom-fields) for the API when creating custom fields. For example, a rating field with stars might be beautiful, but it is not supported in the API.
 
 ### STEP 5 Pre-filling, hiding and un-requiring fields
 
 * To make it as easy for the reader as possible to fill in the form, hide pre-filled fields and un-require as many fields as possible. To do this:
 
-Pre-fill all fields that you need and already know, like customer name or email. Click on the `...` menu of the field and enable `Hide`. Uncheck all `Required` checkboxes of fields, that are not strictly necessary.
+Pre-fill all fields that you need and already know, like customer name or email. Click on the `...` menu of the field and enable `Hide`. Disable all `Required` checkboxes of fields, that are not strictly necessary.
 
 Then, note the content you pre-filled for yourself to get back to it later.
 
-IMPORTANT: Pre-filled content gets only effective, if you also change it in the link of the form you create. Otheriwse you will see _XXXX_ in the created task. You cannot test this featuren via the `Viewing` mode. Therefore, you have to go back to this step in [STEP 8]().
+IMPORTANT: Pre-filled content gets only effective, if you also change it in the link of the form you create. Otheriwse you will see _XXXX_ in the created task. You cannot test this feature via the `Viewing` mode. Therefore, you have to go back to this step in [STEP 7](https://github.com/utaschulz1/FinalProjectClickup/wiki/2-Clickup--views#step-8-testing-the-form).
 
 ###STEP 6 Personalizing the fields
 
 * To get a fast overview over the submitted data, you can add field content additionally to the task description. To do this:
 Click on the `...` menu of the field and enable `Also add to task description`
 
-* To talk directly to the reader you can change the lables of the fields. To do this, click on the editing symbol of the lable and type.
+* To talk directly to the reader you can change the lables of the fields. To do this, click on the editing symbol of the lable and start typing.
 
-* You can edit the confirmation message after submitting. To do this click on `Edit response` at the bottom of the form and type your message.
+* You can edit the confirmation message, that is displayed after submitting. To do this click on `Edit response` at the bottom of the form and type your message.
 
->Go to `Viewing` mode and check the result.
+>Go to `Viewing` mode and check the look of your form.
 
-### STEP 8 Testing the form
+### STEP 7 Testing the form
 To test the form, click on `Copy link`. Open the link in the Browser.
 
-Now you can modify the link in the browser to enter the pre-filled content from [STEP 5]()
-, fill in the form and click `Submit`.
+Now you can modify the link in the browser to enter the pre-filled content from [STEP 5](https://github.com/utaschulz1/FinalProjectClickup/wiki/2-Clickup--views#step-5-pre-filling-hiding-and-un-requiring-fields). To do this change the link in the browser like this:
+
+https://forms.clickup.com/f/q6q90-641/MOQBY43OEOS1V6JUID?Task%20name=xxxxx&Company=xxxxx&Name=xxxxx&Email=xxxxx
+
+IMPORTANT: Use %20 for spaces. The text must be exactly the same as in the form. Change to:
+
+https://forms.clickup.com/f/q6q90-641/MOQBY43OEOS1V6JUID?Task%20name=PO1234&Company=Company%20XYZ&Name=Mrs.%20Smith&Email=name@companyyxz.com
+
+Copy the changed link and save it for later use.
+
+Fill in the form. NOTE: If you change anything in your form in Clickup and then refresh the link in the browser, the changes will be effective.
+
+Click `Submit`.
 
 >You should see the confirmation message.
 
-### Step 7 Verifying the dataset
+### Step 8 Verifying the dataset
 To verify the submitted data, open the `list` in the `space` where your form view lives and check if the example task with the pre-filled task name _`PO1234_ was created.
-
-
 
 ### STEP 6 View and share
 
