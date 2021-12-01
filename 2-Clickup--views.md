@@ -81,7 +81,7 @@ Then, note the content you pre-filled for yourself to get back to it later.
 
 IMPORTANT: Pre-filled content gets only effective, if you also change it in the link of the form you create. Otheriwse you will see _XXXX_ in the created task. You cannot test this feature via the `Viewing` mode. Therefore, you have to go back to this step in [STEP 7](https://github.com/utaschulz1/FinalProjectClickup/wiki/2-Clickup--views#step-8-testing-the-form).
 
-##STEP 6 Personalizing the fields
+### STEP 6 Personalizing the fields
 
 * To get a fast overview over the submitted data, you can add field content additionally to the task description. To do this:
 Click on the `...` menu of the field and enable `Also add to task description`
