@@ -60,7 +60,7 @@ Optionally, you can do this:
 * click on the Clickup avatar on the form to upload an image
 * click on the description field on the form to enter a description for the reader
 
->Click on the view mode to see the result
+>Click on the viewing mode to see the result
 
 For cleaner working space close the configuration options by clicking on the gear icon. Also collaps the navigation panel.
 
@@ -72,17 +72,19 @@ The field _Task name_ and _task description_ will be the title and the descripti
 You can [add custom fields](https://github.com/utaschulz1/FinalProjectClickup/wiki/1-Getting-startet-with-Clickup#about-custom-fields) as in the example.
 
 ### STEP 5 Personalizing the fields
-These are your options:
-* pre-fill and hide fields, in the example this is done for task name, customer name, email, company name
-* un-require fields, all fields are required by default
-* add field content to task description, in the example this is done for email, customer name and company name
-* change label to talk directly to your reader, the lable is changed in the view for the reader only
-* edit response, that is, the confirmation message after submitting
 
-To make it as easy for the reader as possible to fill in the form, hide pre-filled fields and un-require as many fields as possible. 
+* To make it as easy for the reader as possible to fill in the form, hide pre-filled fields and un-require as many fields as possible. To do this:
 
-To do this:
-Pre-fill all fields that you need like customer name or email. Click on the `...`menu and check `Hide`. Uncheck all `Required`checkboxes, that are not strictly necessary.
+Pre-fill all fields that you need and already know, like customer name or email. Click on the `...`menu of the field and enable `Hide`. Uncheck all `Required`checkboxes of fields, that are not strictly necessary. NOTE: You can only submit pre-filled content using the form link, not via the `Viewing`mode.
+
+* To get a fast overview over the submitted data, you can add field content additionally the task description. To do this:
+Click on the `...`menu of the field and enable Àlso add to task description`
+
+* To talk directly to the reader you can change the lables of the fields. To do this just type them over.
+
+* You can edit the confirmation message after submitting. To do this click on `Edit response`at the bottom of the form and type your message.
+
+
 
 ### STEP 6 View and share
 
