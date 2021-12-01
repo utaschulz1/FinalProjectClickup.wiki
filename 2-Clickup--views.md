@@ -75,14 +75,24 @@ You can [add custom fields](https://github.com/utaschulz1/FinalProjectClickup/wi
 
 * To make it as easy for the reader as possible to fill in the form, hide pre-filled fields and un-require as many fields as possible. To do this:
 
-Pre-fill all fields that you need and already know, like customer name or email. Click on the `...`menu of the field and enable `Hide`. Uncheck all `Required`checkboxes of fields, that are not strictly necessary. NOTE: You can only submit pre-filled content using the form link, not via the `Viewing`mode.
+Pre-fill all fields that you need and already know, like customer name or email. Click on the `...` menu of the field and enable `Hide`. Uncheck all `Required` checkboxes of fields, that are not strictly necessary. NOTE: You can only submit pre-filled content using the form link, not via the `Viewing` mode.
 
-* To get a fast overview over the submitted data, you can add field content additionally the task description. To do this:
-Click on the `...`menu of the field and enable Àlso add to task description`
+* To get a fast overview over the submitted data, you can add field content additionally to the task description. To do this:
+Click on the `...` menu of the field and enable `Also add to task description`
 
-* To talk directly to the reader you can change the lables of the fields. To do this just type them over.
+* To talk directly to the reader you can change the lables of the fields. To do this, click on the editing symbol of the lable and type.
 
-* You can edit the confirmation message after submitting. To do this click on `Edit response`at the bottom of the form and type your message.
+* You can edit the confirmation message after submitting. To do this click on `Edit response` at the bottom of the form and type your message.
+
+>Go to `Viewing` mode and check the result.
+
+### STEP 6 Testing the form
+To test the form, click on `Copy link`. Open the link in the Browser, fill in the form and click `Submit`.
+
+>You should see the confirmation message.
+
+### Step 7 Verifying the dataset
+To verify the submitted data, open the `list` in the `space` where your form view lives and check if the example task with the pre-filled task name _`PO1234_ was created.
 
 
 
