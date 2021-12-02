@@ -17,9 +17,9 @@ Clickup is organized in levels. The highest level is your workspace. This is the
 Lists are obligatory, A task needs to be in a list. Tasks can be visible in various lists. A Task has a status that can change.
 Views serve to sort, filter and calculate the information stored on the different levels
 
-# Tasks
+# Clickup Tasks
 ## About tasks
-A task is where your dataset lives. This can be a real task with due date and assignee, or it can be a vendor dataset in your vendor database, that you organized in list. It can be a lead contact in your customer management database. A task is a set of data that you can shape and that you can carry through a process or a workflow by changing the status - automatically triggered or manually.
+A task in clickup is where your dataset lives. This can be a real task with due date and assignee, or it can be a vendor dataset in your vendor database, that you organized in list. It can be a lead contact in your customer management database. A task is a set of data that you can shape and that you can carry through a process or a workflow by changing the status - automatically triggered or manually.
 
 ## How to create a task
 
