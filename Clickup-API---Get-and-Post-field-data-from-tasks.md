@@ -42,6 +42,8 @@ Click on `Authorize` in Swaggger UI and paste the API key.
 # How to Get a complete task with all fields
 
 Prerequisite:
+Authorization by [Personal Token or OAuth2 Flow](http://clickup.com/api).
+
 If you want to test the endpoint in Swagger, you have to make Swagger pass an Authorization header along with the HTTP request. To do this you need to [enter the API credentials in Swagger](https://github.com/utaschulz1/FinalProjectClickup/wiki/Clickup-API---Get-and-Post-field-data-from-tasks#how-to-add-a-security-scheme-to-authenticate-the-clickup-api-in-swagger-ui-using-the-personal-token).  
 
 ## STEP 1 Writing the method
