@@ -1,7 +1,7 @@
 With [Clickup's API](https://clickup.com/api) you can get and post most of the parameters that are available in Clickup.
 
 # How to add a security scheme to authenticate the Clickup API in Swagger UI using the personal token
-There 2 ways to authorize access to the Clickup API
+There are 2 ways to authorize access to the Clickup API
 * Personal Token - use this, if you need the API for personal use, for example, for testing endpoints in Swagger UI
 * OAuth2 Flow - use this, if you want to develope an Application that others can use
 
@@ -10,23 +10,22 @@ Here, the personal token method will be described.
 ## Step 1 Adding security scheme
 At the end of your code file add the following code:
 
-``securitySchemes:``
+```securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      name: Authorization
+      in: header
+```
 
-    ``ApiKeyAuth:``
-
-      ``type: apiKey``
-
-      ``name: Authorization``
-
-      ``in: header``
 
 
 ## STEP 2 Applying security
 At the end of each method that you want to give access to the Clickup API add the following code:
 
-``security:``
-
-    ``- ApiKeyAuth: []``
+```
+security:
+   -ApiKeyAuth: []
+```
 
 >The `Authorize`field appears next to the server field.
 
@@ -62,9 +61,9 @@ https://app.clickup.com/t/1vxbmem
 ![Find task ID](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Task_ID%20screenshot.jpg)
 
 ## STEP 3 Specify a task by using its name instead of the ID
-You can also use the name of the task instead of the ID in this parameter. In this case you have to set custom_task_id true.
+You can also use the name (PO12345 in the screenshot above) of the task instead of the ID in this parameter. In this case you have to set custom_task_id true.
 
-You also need to specify the parameter `team_id`. _Team_ is legacy for _Workspace_. You still find it in the links. IF you click on your workspace level you will find the workspace ID (see screenshot below).
+You also need to specify the parameter `team_id`. _Team_ is legacy for _Workspace_. You still find _Team_ in the links. If you click on your workspace level you will find the workspace ID (see screenshot below).
 
 `GET`https://api.clickup.com/api/v2/task/PO12345/?custom_task_ids=true&team_id=24337696&include_subtasks=
 
