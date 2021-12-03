@@ -10,7 +10,8 @@ Here, the personal token method will be described.
 ## Step 1 Adding security scheme
 At the end of your code file add the following code:
 
-```securitySchemes:
+```
+securitySchemes:
     ApiKeyAuth:
       type: apiKey
       name: Authorization
