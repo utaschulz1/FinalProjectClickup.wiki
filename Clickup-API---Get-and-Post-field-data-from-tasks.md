@@ -10,18 +10,23 @@ Here, the personal token method will be described.
 ## Step 1 Adding security scheme
 At the end of your code file add the following code:
 
-``securitySchemes:
-    ApiKeyAuth:
-      type: apiKey
-      name: Authorization
-      in: header``
+``securitySchemes:``
+
+    ``ApiKeyAuth:``
+
+      ``type: apiKey``
+
+      ``name: Authorization``
+
+      ``in: header``
 
 
 ## STEP 2 Applying security
 At the end of each method that you want to give access to the Clickup API add the following code:
 
-``security:
-      - ApiKeyAuth: []``
+``security:``
+
+    ``- ApiKeyAuth: []``
 
 >The `Authorize`field appears next to the server field.
 
@@ -43,15 +48,16 @@ If you want to test the endpoint in Swagger, you have to make Swagger pass an Au
 
 Place the method like this:
 
-`GET`https://api.clickup.com/api/v2/task/`task_id`/?custom_task_ids=&team_id=&include_subtasks=
+`GET`https://api.clickup.com/api/v2/task/task_id/?custom_task_ids=&team_id=&include_subtasks=
 
 ## STEP 2 Specify task_id
 If you want to call the task by its ID , then this is the only parameter that you have to fill in.
 
 task_id is the main parameter. You find it at the end of the link of your task.
-https://app.clickup.com/t/`1vxbmem`
 
-`GET`https://api.clickup.com/api/v2/task/`1vxbmem`/?custom_task_ids=&team_id=&include_subtasks=
+https://app.clickup.com/t/1vxbmem
+
+`GET`https://api.clickup.com/api/v2/task/1vxbmem/?custom_task_ids=&team_id=&include_subtasks=
 
 ![Find task ID](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Task_ID%20screenshot.jpg)
 
@@ -60,7 +66,7 @@ You can also use the name of the task instead of the ID in this parameter. In th
 
 You also need to specify the parameter `team_id`. _Team_ is legacy for _Workspace_. You still find it in the links. IF you click on your workspace level you will find the workspace ID (see screenshot below).
 
-`GET`https://api.clickup.com/api/v2/task/`PO12345`/?custom_task_ids=true&team_id=24337696&include_subtasks=
+`GET`https://api.clickup.com/api/v2/task/PO12345/?custom_task_ids=true&team_id=24337696&include_subtasks=
 
 NOTE: You have to authorize the access to the global worspace by using the OAuth2 flow `Get Authorized Teams` (remeber, _team_ is legacy for _workspace_). See [OAuth2 Flow](http://clickup.com/api).
 
@@ -68,7 +74,12 @@ NOTE: You have to authorize the access to the global worspace by using the OAuth
 
 ## STEP 4 Call Subtasks as well
 To call all subtask just set the parameter subtask=true:
-`GET`https://api.clickup.com/api/v2/task/`1vxbmem`/?custom_task_ids=&team_id=&include_subtasks=true
+
+`GET`https://api.clickup.com/api/v2/task/1vxbmem/?custom_task_ids=&team_id=&include_subtasks=true
+
+# How to Get all custom field that were created in a specific list
+
+# How to Post a field value into a field in a specific task
 
 # API: Supported field types of custom fields
 Usually you would use a string. However, in some cases an integer might be returned. 
