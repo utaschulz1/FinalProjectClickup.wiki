@@ -70,7 +70,7 @@ You also need to specify the parameter `team_id`. _Team_ is legacy for _Workspac
 
 `GET`https://api.clickup.com/api/v2/task/PO12345/?custom_task_ids=true&team_id=24337696&include_subtasks=
 
-NOTE: You have to authorize the access to the global worspace by using the OAuth2 flow `Get Authorized Teams` (remeber, _team_ is legacy for _workspace_). See [OAuth2 Flow](http://clickup.com/api).
+NOTE: You have to authorize the access to the global workspace by using the OAuth2 flow `Get Authorized Teams` (remember, _team_ is legacy for _workspace_). See [OAuth2 Flow](http://clickup.com/api).
 
 ![Find workspace-team ID](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Workspace%20link%20called%20team%20screenshot.jpg)
 
@@ -79,7 +79,7 @@ To call all subtask just set the parameter subtask=true:
 
 `GET`https://api.clickup.com/api/v2/task/1vxbmem/?custom_task_ids=&team_id=&include_subtasks=true
 
-# How to Get all custom field that were created in a specific list
+# How to Get all custom fields that were created in a specific list
 
 # How to Post a field value into a field in a specific task
 
