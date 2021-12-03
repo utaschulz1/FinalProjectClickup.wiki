@@ -31,7 +31,7 @@ Using the status field and the Clickup API you can get testimonial data to your 
 You need to have created a space, and a list in that space. In this example the space we use is called _Translations_. The list we use is called _Testimonials_.
 
 ### STEP 1 Opening new view options
-For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: You would not be able to choose which list the form will be created in, and you could move the list including the form to elsewhere in your workspace. 
+For this tutorial, we will create a form on space level. On list level, the steps are the same. There are 2 differences on list level: 1 You would not be able to choose which list the task will be created in on submitting the form. 2 You could move the list including the form to elsewhere in your workspace. 
 
 ![Opening New View options to create a Clickup View](https://github.com/utaschulz1/FinalProjectClickup/blob/main/STEP1%20Opening%20New%20View%20Options.jpg)
 
