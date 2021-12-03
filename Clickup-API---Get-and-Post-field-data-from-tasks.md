@@ -8,9 +8,13 @@ There 2 ways to authorize access to the Clickup API
 ## Step 1 Adding security scheme
 At the end of your code file add the following code:
 ``securitySchemes:
+
     ApiKeyAuth:
+
       type: apiKey
+
       name: Authorization
+
       in: header``
 We use `Authorization`, because this is how the Clickup API calls
 
