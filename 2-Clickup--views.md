@@ -132,6 +132,7 @@ To verify the submitted data, open the `list` in the `space` where your form vie
 ![Verifiying the dataset](https://github.com/utaschulz1/FinalProjectClickup/blob/main/Step8%20Verifying%20the%20dataset.jpg)
 
 ### STEP 9 View and share
+You can always view your form in form view by selectint the `viewing`mode. Remember to share the modified link, if your field contains hidden fields.
 
 ## About processing form data
 * processing data  from one dataset, that is, from one task
